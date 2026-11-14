@@ -63,7 +63,7 @@ const POSTS = {
   urus: {
     type: 'Reel', title: 'Hidden Reps #5', hook: 'Winter doesn\'t care about your 650 horses.',
     verse: 'Sprüche 21:31', date: '2026-11-14', time: '19:00',
-    cover: 'Coverbild bearbeitet EL SANTO selbst, Claude setzt den Text: Glow «WINTER DOESN\'T CARE ABOUT YOUR 650 HORSES.», PROVERBS 21:31, Kreuz.',
+    cover: 'Fertig: Projektdateien adamantvs/urus-reel/Cover Hidden Reps 5 – Final.jpg (Urus auf der Bühne, Text unten). Glow «WINTER DOESN\'T CARE ABOUT YOUR 650 HORSES.», PROVERBS 21:31, Kreuz.',
     note: 'Dein Schnitt, 29 s. Ein Gedanke: Kraft hilft im Winter nichts, Vorbereitung schon. Meinen Teil mache ich, den Rest macht Gott (Spr 21:31). Ende loopt auf das Hinlaufen am Anfang.',
     slides: [
       '0,0–4,6 s · Zum Urus laufen (hinten + vorne auf der Bühne) · WINTER DOESN\'T CARE ABOUT YOUR 650 HORSES. (gross, oben, ab Bild 1)',
@@ -90,7 +90,7 @@ const POSTS = {
         { id: 'urus-p3', t: 'Ersten Kommentar anpinnen' },
       ],
     },
-    caption: `Winter tires on a Lamborghini Urus. I can't control the snow. Only how ready I am.
+    caption: `Winter tires on a Lamborghini Urus. Strength was never the problem. Being ready was.
 
 "The horse is made ready for the day of battle, but the victory belongs to the LORD."
 – Proverbs 21:31 (ESV)
