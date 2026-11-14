@@ -90,7 +90,9 @@ const POSTS = {
         { id: 'urus-p3', t: 'Ersten Kommentar anpinnen' },
       ],
     },
-    caption: `Winter tires on a Lamborghini Urus. Strength was never the problem. Being ready was.
+    caption: `Lamborghini Urus winter tire change. Strength was never the problem. Being ready was.
+
+Christian mechanic, swapping summer rubber for Pirelli winter tires before the first snow.
 
 "The horse is made ready for the day of battle, but the victory belongs to the LORD."
 – Proverbs 21:31 (ESV)
